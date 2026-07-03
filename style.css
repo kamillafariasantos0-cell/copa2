@@ -1,0 +1,287 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    }
+    
+    body{
+    
+    background:#4a6e43;
+    font-family:Inter,sans-serif;
+    display:flex;
+    justify-content:center;
+    padding:50px;
+    position:relative;
+    }
+    
+    .background{
+    
+    position:fixed;
+    inset:0;
+    
+    .background{
+        position: fixed;
+        inset: 0;
+        background: url("Img/e9b3d7cd-2f85-4a34-bac7-9cce224ac781.jpg") center center/cover no-repeat;
+        z-index: -1;
+    }
+    
+    }
+    
+    .container{
+    
+    width:900px;
+    background:rgb(223, 230, 126);
+    
+    }
+    
+    header{
+    
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    
+    padding:35px 60px;
+    
+    font-size:13px;
+    letter-spacing:2px;
+    
+    }
+    
+    .logo{
+    
+    text-align:center;
+    
+    }
+    
+    .logo h2{
+    
+    font-family:'Cormorant Garamond',serif;
+    font-size:42px;
+    
+    }
+    
+    .logo p{
+    
+    font-size:12px;
+    
+    }
+    
+    .hero{
+    
+    padding:0 60px 50px;
+    
+    }
+    
+    .hero h1{
+    
+    text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    
+    font-size:60px;
+    font-weight:400;
+    
+    margin-bottom:30px;
+    
+    }
+    
+    .hero img{
+    
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    
+    }
+    
+    .features{
+    
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    
+    text-align:center;
+    
+    padding:40px 60px;
+    border-top:1px solid #000000;
+    border-bottom:1px solid #000000;
+    
+    }
+    
+    .features div{
+    
+    padding:20px;
+    
+    }
+    
+    .features h3{
+    
+    font-size:32px;
+    margin-bottom:20px;
+    
+    }
+    
+    .features p{
+    
+    font-size:14px;
+    color:#111010;
+    line-height:24px;
+    
+    }
+    
+    .about{
+    
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    
+    padding:70px 60px;
+    
+    align-items:center;
+    
+    }
+    
+    .about img{
+    
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    
+    }
+    
+    .about h2{
+    
+    font-family:'Cormorant Garamond',serif;
+    font-size:48px;
+    font-weight:400;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    .about p{
+    
+    line-height:30px;
+    color:#000000;
+    
+    margin-bottom:25px;
+    
+    }
+    
+    .about a{
+    
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+    
+    }
+    
+    .curriculum{
+    
+    padding:60px;
+    
+    }
+    
+    .curriculum h2{
+    
+    font-size:52px;
+    
+    font-family:'Cormorant Garamond',serif;
+    font-weight:400;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    .curriculum p{
+    
+    width:75%;
+    line-height:28px;
+    color:#000000;
+    margin-bottom:45px;
+    
+    }
+    
+    .gallery{
+    
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    
+    gap:25px;
+    
+    }
+    
+    .card{
+    
+    transition:.4s;
+    
+    }
+    
+    .card img{
+    
+    width:100%;
+    height:270px;
+    
+    object-fit:cover;
+    
+    }
+    
+    .card span{
+    
+    display:block;
+    text-align:center;
+    padding:15px;
+    
+    font-size:14px;
+    
+    }
+    
+    .card:hover{
+    
+    transform:translateY(-8px);
+    
+    }
+    
+    footer{
+    
+    padding:40px;
+    
+    text-align:center;
+    
+    border-top:1px solid #000000;
+    
+    color:#000000;
+    
+    }
+    
+    @media(max-width:900px){
+    
+    .container{
+    
+    width:100%;
+    
+    }
+    
+    .hero h1{
+    
+    font-size:42px;
+    
+    }
+    
+    .about{
+    
+    grid-template-columns:1fr;
+    
+    }
+    
+    .gallery{
+    
+    grid-template-columns:1fr;
+    
+    }
+    
+    .features{
+    
+    grid-template-columns:1fr;
+    
+    }
+    
+    }
